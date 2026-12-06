@@ -24,16 +24,18 @@ Every case file follows a standardized triage workflow:
 
 ## 📋 Case Files
 
+*Ordered by operational impact — starting with flagship multi-source SIEM/EDR intrusions (Linux & Windows), followed by deep SPL threat hunting, packet-level forensics, high-volume phishing queue triage, and static malware analysis.*
+
 | Case # | Alert & Scenario | Focus | Verdict | Report |
 | :---: | :--- | :--- | :---: | :---: |
-| **01** | [ET MALWARE MirrorBlast CnC Activity M3 (TA505)](cases/case-01-warzone-1/investigation.md) | PCAP / C2 Triage | **True Positive** | [Read Case File](cases/case-01-warzone-1/investigation.md) |
-| **02** | [Persistence & Lateral Execution via WMIC & PowerShell](cases/case-02-investigating-with-splunk/investigation.md) | SIEM / Splunk | **True Positive** | [Read Case File](cases/case-02-investigating-with-splunk/investigation.md) |
-| **03** | [Phishing Unfolding – DNS Exfiltration via PowerShell & nslookup](cases/case-03-phishing-unfolding/investigation.md) | SOC Sim / Splunk / Sysmon | **True Positive** | [Read Case File](cases/case-03-phishing-unfolding/investigation.md) |
-| **04** | [End-to-End Enterprise Intrusion – Macro Foothold to Exfiltration](cases/case-04-macro-foothold-to-exfiltration/investigation.md) | SOC Sim / Sysmon / C2 | **True Positive** | [Read Case File](cases/case-04-macro-foothold-to-exfiltration/investigation.md) |
-| **05** | [CRM Portal Breach – Web Shell Upload to Database Exfiltration](cases/case-05-portal-drop/investigation.md) | Splunk / EDR / Linux | **True Positive** | [Read Case File](cases/case-05-portal-drop/investigation.md) |
+| **01** | [CRM Portal Breach – Web Shell Upload to Database Exfiltration](cases/case-01-portal-drop/investigation.md) | Splunk / EDR / Linux | **True Positive** | [Read Case File](cases/case-01-portal-drop/investigation.md) |
+| **02** | [End-to-End Enterprise Intrusion – Macro Foothold to Exfiltration](cases/case-02-macro-foothold-to-exfiltration/investigation.md) | SOC Sim / Sysmon / C2 | **True Positive** | [Read Case File](cases/case-02-macro-foothold-to-exfiltration/investigation.md) |
+| **03** | [Persistence & Lateral Execution via WMIC & PowerShell](cases/case-03-investigating-with-splunk/investigation.md) | SIEM / Splunk | **True Positive** | [Read Case File](cases/case-03-investigating-with-splunk/investigation.md) |
+| **04** | [ET MALWARE MirrorBlast CnC Activity M3 (TA505)](cases/case-04-warzone-1/investigation.md) | PCAP / C2 Triage | **True Positive** | [Read Case File](cases/case-04-warzone-1/investigation.md) |
+| **05** | [Phishing Unfolding – DNS Exfiltration via PowerShell & nslookup](cases/case-05-phishing-unfolding/investigation.md) | SOC Sim / Splunk / Sysmon | **True Positive** | [Read Case File](cases/case-05-phishing-unfolding/investigation.md) |
 | **06** | [Malicious PDF Analysis – Weaponized PDF Launch to Encoded PowerShell](cases/case-06-pdf-malware-analysis/investigation.md) | Malware Analysis / PDF | **True Positive** | [Read Case File](cases/case-06-pdf-malware-analysis/investigation.md) |
 
-> **Note on False Positive & Benign Noise Triage:** Real SOC queues are dominated by benign noise. Inside these multi-alert scenarios, see **Case 03** (triaging 35 unexecuted spam/phishing alerts vs. 1 real endpoint intrusion), **Case 04 – Evidence 6** (verifying and closing Alert 6352 on Microsoft Office's signed `ai.exe` helper as a False Positive without host escalation), and **Case 05 – Alert 4** (verifying hands-on-keyboard root maintenance on `TMPEU-UATSERVER` as isolated/benign).
+> **Note on False Positive & Benign Noise Triage:** Real SOC queues are dominated by benign noise. Inside these multi-alert scenarios, see **Case 01 – Alert 4** (verifying hands-on-keyboard root maintenance on `TMPEU-UATSERVER` as isolated/benign), **Case 02 – Evidence 6** (verifying and closing Alert 6352 on Microsoft Office's signed `ai.exe` helper as a False Positive without host escalation), and **Case 05** (triaging 35 unexecuted spam/phishing alerts vs. 1 real endpoint intrusion).
 
 ---
 

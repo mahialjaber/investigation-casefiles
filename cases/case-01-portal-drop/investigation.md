@@ -1,4 +1,4 @@
-# Case 05: CRM Portal Breach – Web Shell Upload to Reverse Shell & Database Exfiltration
+# Case 01: CRM Portal Breach – Web Shell Upload to Reverse Shell & Database Exfiltration
 
 - **Environment:** TryHackMe – Portal Drop (Medium)
 - **Triage Scope:** Multi-Source Telemetry (Splunk Enterprise Web Access Logs, TryDetectMe XDR - the EDR product simulated inside the TryHackMe room, Decodora Offline Decoder, VirusTotal CTI)
@@ -133,7 +133,7 @@ To ensure defensible Tier-1 alert triage, potential benign explanations were eva
 - **Perimeter Egress & Ingress Filtering:** Block attacker ingress IP `34.67.91[.]83` and C2 IP `115.58.148[.]86` at perimeter firewalls, and sinkhole `portaldrop2025[.]xyz` at internal DNS resolvers.
 - **Database & Application Credential Rotation:** Rotate the database credentials exposed in `/etc/trycrm/config.json` and force password/session resets for all customer/user records inside the exfiltrated `prod.db` database.
 
-### 4. SIEM Detection Engineering Queries
+### 3. SIEM Detection Engineering Queries
 
 #### Query 1 (Splunk): Detect Web Shell Access in Uploads Directories
 ```spl

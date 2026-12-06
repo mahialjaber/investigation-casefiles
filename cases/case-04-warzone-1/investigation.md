@@ -1,4 +1,4 @@
-# Case 01: ET MALWARE MirrorBlast CnC Activity M3 (TA505)
+# Case 04: ET MALWARE MirrorBlast CnC Activity M3 (TA505)
 
 - **Environment:** TryHackMe – *Warzone 1* (Medium) | Static PCAP Investigation (Suricata, Brim / Zui, Wireshark)
 - **Alert ID / Rule:** `ET MALWARE MirrorBlast CnC Activity M3`
@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Executive Summary (3 sentences max)
+## 1. Executive Summary
 An IDS/IPS alert (`ET MALWARE MirrorBlast CnC Activity M3`) triggered on outbound command-and-control (C2) traffic initiated by internal workstation `DESKTOP-6RXUZ74` (`172[.]16[.]1[.]102`) to external infrastructure `169[.]239[.]128[.]11`. Deep packet inspection confirmed the host staged multiple malicious MSI packages (`filter.msi` and `10opd3r_load.msi`) across several external servers, dropping persistent executables into `C:\ProgramData` and exfiltrating Active Directory domain credentials for user `dwight.morales`. Recommended immediate network isolation of the affected workstation, enterprise boundary blocking of all defanged TA505 indicators, and Tier-2 incident response escalation.
 
 ---

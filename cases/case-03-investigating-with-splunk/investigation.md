@@ -1,4 +1,4 @@
-# Case 02: Unauthorized Persistence & Remote Execution via WMIC and Encoded PowerShell
+# Case 03: Unauthorized Persistence & Remote Execution via WMIC and Encoded PowerShell
 
 - **Environment:** TryHackMe – *Investigating with Splunk* (Medium) | Static SIEM Dataset (Sysmon & Windows Event Logs)
 - **Severity:** `Critical` | **Triage Verdict:** `True Positive`

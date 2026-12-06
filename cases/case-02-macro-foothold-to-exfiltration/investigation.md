@@ -1,4 +1,4 @@
-# Case 04: End-to-End Enterprise Intrusion – Weaponized Macro Foothold to C2 & Data Exfiltration
+# Case 02: End-to-End Enterprise Intrusion – Weaponized Macro Foothold to C2 & Data Exfiltration
 
 - **Environment:** TryHackMe SOC Simulator – Enterprise Intrusion Lifecycle (Medium)
 - **Triage Scope:** Multi-stage alert queue (Sysmon, Windows Event Logs, Network Telemetry)

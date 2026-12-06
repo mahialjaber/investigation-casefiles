@@ -1,4 +1,4 @@
-# Case 03: Phishing Unfolding – Phishing-to-DNS-Exfiltration on `win-3450`
+# Case 05: Phishing Unfolding – Phishing-to-DNS-Exfiltration on `win-3450`
 
 - **Environment:** TryHackMe SOC Simulator – *Phishing Unfolding* (Medium) | SIEM: Splunk 8.2.6 | Data sources: Sysmon, Email logs
 - **Alert Volume:** 36 alerts total – mix of phishing/spam emails and Sysmon process alerts
