@@ -42,4 +42,4 @@ Every case file follows a standardized triage workflow:
 ## 👤 Author
 
 * **Mahi Al Jaber** ([@mahialjaber](https://github.com/mahialjaber))  
-* Security Analyst / Detection Engineer | [X (@mahialjaber)](https://x.com/mahialjaber)
+* Security Analyst / Detection Engineer | [X (@mahialjaver)](https://x.com/mahialjaver)
